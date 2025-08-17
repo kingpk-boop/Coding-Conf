@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Conf</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="logo"><img src="logo-full.svg" alt="Logo" ></div>
+
+    <h1>Your Journey to Coding Conf<br>2025 Starts Here!</h1><br>
+    <p class="p2">Score your spot at next your's biggest coding conference</p><br><br>
+
+    <div id="upload-box">
+        <div class="upload-area">
+           <label for="avatar" >
+      <!-- Upload Cloud Icon (SVG) -->
+           <img src="icon-upload.svg">  
+           <p>Drag and drop or click to upload</p>
+           </label>
+           <!-- <input type="file" id="avatar"> -->
+        
+        
+          <input type="file" id="avatar" accept="image/*">
+        </div>
+    <p class="note">Upload your photo (JPG or PNG, max size: 500KB).</p>
+    </div>
+
+    <script>
+      const div = document.getElementById("upload-box");
+      const input = document.getElementById("avatar");
+
+      div.addEventListener("click", () => {
+      input.click(); // trigger hidden input
+      });
+     </script>
+
+    <div class="container">
+        <p>Full Name</p>
+        <input type="text" id="name">
+        <label for="name"></label>
+    </div>
+    <div class="container">
+        <p>Email Address</p>
+        <input type="email" id="email"  placeholder="example@email.com">
+        <label for="email"></label>
+    </div>
+    <div class="container">
+        <p>GitHub Username</p>
+        <input type="text" id="gitusername" placeholder="@yourusername">
+        <label for="gitusername"></label>
+    </div>
+    <div class="container">
+        <button id="generate">Generate My Ticket</button>
+    </div>
+</body>
+</html>
